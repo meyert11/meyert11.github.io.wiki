@@ -1,1 +1,2 @@
-Alma mater | Wake Forest University
+**Alma mater** | Florida Atlantic University
+                 Wake Forest University
