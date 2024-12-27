@@ -1,1 +1,6 @@
-![](https://github.com/meyert11/meyert11.github.io/tree/main/assets/img/Lab_s.png)
+# Travis Meyer
+Brain-Inspired Data Scientist
+## Alma mater
+Florida Atlantic University
+Wake Forest University
+Carnegie Mellon University
