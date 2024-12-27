@@ -1,3 +1,4 @@
+![Logo](/assets/img/Lab_s75.png)
 # Travis Meyer
 Brain-Inspired Data Scientist
 ## Alma mater
