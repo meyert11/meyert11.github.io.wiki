@@ -1,17 +1,17 @@
 # Travis Meyer
 Brain-Inspired Data Scientist
-### Alma mater
+## Alma mater
 ```
 Florida Atlantic University
 Wake Forest University
 Carnegie Mellon University
 ```
-### Fields
+## Fields
 ```
 Neuroscience
 Data Science
 ```
-### Institutions
+## Institutions
 University of Pennsylvania
-### Website
+## Website
 www.travismeyerphd.com
